@@ -1,0 +1,15 @@
+{
+  "name": "@worldos/kernel",
+  "version": "0.0.1",
+  "description": "WorldOS reference kernel: the nine records and the fifteen guarantees as checks",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": "./src/index.ts",
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\""
+  }
+}
